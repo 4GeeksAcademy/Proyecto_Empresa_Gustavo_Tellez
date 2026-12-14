@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Solicita información comercial sobre gestión de almacenes, última milla y logística inversa para e-commerce con TrackFlow.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" href="data:,">
+    <title>Solicitar información | TrackFlow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Afacad Flux", sans-serif;
+        --font-sans: "Instrument Sans", sans-serif;
+        --font-mono: "Spline Sans Mono", monospace;
+      }
+    </style>
+    <script src="validation.js" defer></script>
+  </head>
+  <body class="bg-[#EDF5F9] font-sans text-[#151D20] antialiased">
+    <a class="sr-only z-50 rounded-sm bg-white p-3 text-[#151D20] focus:not-sr-only focus:fixed focus:left-4 focus:top-4" href="#contenido">Saltar al contenido</a>
+    <header class="border-b border-[#E0C0B3]/50 bg-white">
+      <div class="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6">
+        <a class="font-display text-2xl font-bold text-[#151D20] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#076969]" href="index.html" aria-label="TrackFlow, inicio">Track<span class="text-[#9F3C00]">Flow</span></a>
+        <nav aria-label="Navegación principal" class="order-3 w-full sm:order-none sm:w-auto">
+          <ul class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-[#151D20] sm:gap-x-6">
+            <li><a class="rounded-sm hover:text-[#076969] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#076969]" href="index.html#inicio">Inicio</a></li>
+            <li><a class="rounded-sm hover:text-[#076969] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#076969]" href="index.html#servicios">Servicios</a></li>
+            <li><a class="rounded-sm hover:text-[#076969] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#076969]" href="index.html#cobertura">Cobertura</a></li>
+            <li><a class="rounded-sm hover:text-[#076969] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#076969]" href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <a class="rounded-sm text-sm font-semibold text-[#076969] underline decoration-[#076969]/40 underline-offset-4 hover:decoration-[#076969] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#076969]" href="index.html">Volver al inicio</a>
+      </div>
+    </header>
+
+    <main id="contenido" class="mx-auto max-w-[960px] px-4 py-10 sm:px-6 sm:py-14">
+      <div class="mb-8 max-w-2xl">
+        <p class="text-sm font-semibold text-[#076969]">TrackFlow · Solicitud comercial</p>
+        <h1 class="mt-2 font-display text-[28px] leading-[34px] font-bold tracking-normal sm:text-[36px] sm:leading-[44px]">Solicitar información</h1>
+        <p class="mt-4 text-base leading-6 text-[#42474F]">Comparte información de tu empresa y tus necesidades logísticas para que el equipo comercial pueda revisar tu solicitud.</p>
+      </div>
+
+      <form id="lead-form" novalidate aria-labelledby="form-title" class="rounded-lg border border-[#E0C0B3]/70 bg-white p-5 shadow-[0_12px_32px_rgba(21,29,32,0.08)] sm:p-8">
+        <h2 id="form-title" class="sr-only">Formulario de solicitud de información</h2>
+        <div class="grid grid-cols-1 gap-x-6 gap-y-5 md:grid-cols-2">
+          <div>
+            <label for="company" class="mb-2 block text-sm leading-5 font-semibold">Nombre de la empresa <span aria-hidden="true" class="text-[#9F3C00]">*</span></label>
+            <input id="company" name="company" type="text" autocomplete="organization" required minlength="2" aria-describedby="company-error" data-invalid="false" class="min-h-12 w-full rounded-md border border-[#8D7166] bg-white px-3 py-2 text-sm text-[#151D20] placeholder:text-[#594238] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969] data-[invalid=true]:border-[#BA1A1A] data-[invalid=true]:bg-[#FFDAD6]">
+            <p id="company-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="contact" class="mb-2 block text-sm leading-5 font-semibold">Persona de contacto <span aria-hidden="true" class="text-[#9F3C00]">*</span></label>
+            <input id="contact" name="contact" type="text" autocomplete="name" required aria-describedby="contact-error" data-invalid="false" class="min-h-12 w-full rounded-md border border-[#8D7166] bg-white px-3 py-2 text-sm text-[#151D20] placeholder:text-[#594238] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969] data-[invalid=true]:border-[#BA1A1A] data-[invalid=true]:bg-[#FFDAD6]">
+            <p id="contact-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="email" class="mb-2 block text-sm leading-5 font-semibold">Email corporativo <span aria-hidden="true" class="text-[#9F3C00]">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required inputmode="email" aria-describedby="email-error" data-invalid="false" class="min-h-12 w-full rounded-md border border-[#8D7166] bg-white px-3 py-2 text-sm text-[#151D20] placeholder:text-[#594238] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969] data-[invalid=true]:border-[#BA1A1A] data-[invalid=true]:bg-[#FFDAD6]">
+            <p id="email-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="phone" class="mb-2 block text-sm leading-5 font-semibold">Teléfono <span aria-hidden="true" class="text-[#9F3C00]">*</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required inputmode="tel" placeholder="+1 213 555 0147" aria-describedby="phone-error" data-invalid="false" class="min-h-12 w-full rounded-md border border-[#8D7166] bg-white px-3 py-2 text-sm text-[#151D20] placeholder:text-[#594238] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969] data-[invalid=true]:border-[#BA1A1A] data-[invalid=true]:bg-[#FFDAD6]">
+            <p id="phone-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="website" class="mb-2 block text-sm leading-5 font-semibold">Sitio web de la empresa <span class="font-normal text-[#594238]">(opcional)</span></label>
+            <input id="website" name="website" type="url" autocomplete="url" inputmode="url" placeholder="https://empresa.com" aria-describedby="website-error" data-invalid="false" class="min-h-12 w-full rounded-md border border-[#8D7166] bg-white px-3 py-2 text-sm text-[#151D20] placeholder:text-[#594238] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969] data-[invalid=true]:border-[#BA1A1A] data-[invalid=true]:bg-[#FFDAD6]">
+            <p id="website-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="country" class="mb-2 block text-sm leading-5 font-semibold">País de operación principal <span aria-hidden="true" class="text-[#9F3C00]">*</span></label>
+            <select id="country" name="country" required aria-describedby="country-error" data-invalid="false" class="min-h-12 w-full rounded-md border border-[#8D7166] bg-white px-3 py-2 text-sm text-[#151D20] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969] data-[invalid=true]:border-[#BA1A1A] data-[invalid=true]:bg-[#FFDAD6]">
+              <option value="" selected disabled>Selecciona una opción</option>
+              <option value="Estados Unidos">Estados Unidos</option>
+              <option value="España">España</option>
+              <option value="Ambos">Ambos</option>
+              <option value="Otro">Otro</option>
+            </select>
+            <p id="country-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="product" class="mb-2 block text-sm leading-5 font-semibold">Tipo de producto <span aria-hidden="true" class="text-[#9F3C00]">*</span></label>
+            <select id="product" name="product" required aria-describedby="product-error" data-invalid="false" class="min-h-12 w-full rounded-md border border-[#8D7166] bg-white px-3 py-2 text-sm text-[#151D20] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969] data-[invalid=true]:border-[#BA1A1A] data-[invalid=true]:bg-[#FFDAD6]">
+              <option value="" selected disabled>Selecciona una opción</option>
+              <option value="Moda">Moda</option>
+              <option value="Electrónica">Electrónica</option>
+              <option value="Cosmética">Cosmética</option>
+              <option value="Alimentación">Alimentación</option>
+              <option value="Otro">Otro</option>
+            </select>
+            <p id="product-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="volume" class="mb-2 block text-sm leading-5 font-semibold">Volumen mensual estimado de envíos <span aria-hidden="true" class="text-[#9F3C00]">*</span></label>
+            <select id="volume" name="volume" required aria-describedby="volume-error volume-warning" data-invalid="false" class="min-h-12 w-full rounded-md border border-[#8D7166] bg-white px-3 py-2 text-sm text-[#151D20] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969] data-[invalid=true]:border-[#BA1A1A] data-[invalid=true]:bg-[#FFDAD6]">
+              <option value="" selected disabled>Selecciona una opción</option>
+              <option value="0-100">0-100</option>
+              <option value="101-500">101-500</option>
+              <option value="501-2000">501-2000</option>
+              <option value="2000+">2000+</option>
+              <option value="No estoy seguro">No estoy seguro</option>
+            </select>
+            <p id="volume-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+            <p id="volume-warning" class="mt-2 rounded-md border border-[#9F3C00]/40 bg-[#EDF5F9] p-3 text-sm leading-6 text-[#151D20]" role="status" hidden><span class="font-semibold text-[#9F3C00]">Advertencia:</span> Para volúmenes menores a 100 envíos mensuales, nuestros servicios podrían no ser la solución más eficiente. ¿Seguro que quieres continuar?</p>
+          </div>
+        </div>
+
+        <fieldset id="services-group" aria-describedby="services-error" aria-required="true" data-invalid="false" class="mt-7 border-t border-[#E0C0B3] pt-6 data-[invalid=true]:rounded-md data-[invalid=true]:outline-2 data-[invalid=true]:outline-offset-4 data-[invalid=true]:outline-[#BA1A1A]">
+          <legend class="px-1 font-semibold">Servicios de interés <span aria-hidden="true" class="text-[#9F3C00]">*</span></legend>
+          <div class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <label class="flex min-h-12 cursor-pointer items-center gap-3 rounded-md border border-[#E0C0B3] px-3 py-2 text-sm hover:bg-[#EDF5F9] has-[:checked]:border-[#076969] has-[:checked]:bg-[#EDF5F9] focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#076969]"><input type="checkbox" name="services" value="Almacenaje" class="size-4 accent-[#9F3C00]">Almacenaje</label>
+            <label class="flex min-h-12 cursor-pointer items-center gap-3 rounded-md border border-[#E0C0B3] px-3 py-2 text-sm hover:bg-[#EDF5F9] has-[:checked]:border-[#076969] has-[:checked]:bg-[#EDF5F9] focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#076969]"><input type="checkbox" name="services" value="Última milla" class="size-4 accent-[#9F3C00]">Última milla</label>
+            <label class="flex min-h-12 cursor-pointer items-center gap-3 rounded-md border border-[#E0C0B3] px-3 py-2 text-sm hover:bg-[#EDF5F9] has-[:checked]:border-[#076969] has-[:checked]:bg-[#EDF5F9] focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#076969]"><input type="checkbox" name="services" value="Logística inversa" class="size-4 accent-[#9F3C00]">Logística inversa</label>
+          </div>
+          <p id="services-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset id="third-party-group" aria-describedby="third-party-error" aria-required="true" data-invalid="false" class="mt-7 border-t border-[#E0C0B3] pt-6 data-[invalid=true]:rounded-md data-[invalid=true]:outline-2 data-[invalid=true]:outline-offset-4 data-[invalid=true]:outline-[#BA1A1A]">
+          <legend class="px-1 font-semibold">¿Actualmente trabajas con otro 3PL? <span aria-hidden="true" class="text-[#9F3C00]">*</span></legend>
+          <div class="mt-3 flex flex-wrap gap-3">
+            <label class="flex min-h-12 cursor-pointer items-center gap-3 rounded-md border border-[#E0C0B3] px-4 py-2 text-sm hover:bg-[#EDF5F9] has-[:checked]:border-[#076969] has-[:checked]:bg-[#EDF5F9] focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#076969]"><input type="radio" name="thirdParty" value="Sí" required class="size-4 accent-[#9F3C00]">Sí</label>
+            <label class="flex min-h-12 cursor-pointer items-center gap-3 rounded-md border border-[#E0C0B3] px-4 py-2 text-sm hover:bg-[#EDF5F9] has-[:checked]:border-[#076969] has-[:checked]:bg-[#EDF5F9] focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#076969]"><input type="radio" name="thirdParty" value="No" required class="size-4 accent-[#9F3C00]">No</label>
+            <label class="flex min-h-12 cursor-pointer items-center gap-3 rounded-md border border-[#E0C0B3] px-4 py-2 text-sm hover:bg-[#EDF5F9] has-[:checked]:border-[#076969] has-[:checked]:bg-[#EDF5F9] focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#076969]"><input type="radio" name="thirdParty" value="Estoy evaluando opciones" required class="size-4 accent-[#9F3C00]">Estoy evaluando opciones</label>
+          </div>
+          <p id="third-party-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="mt-7 border-t border-[#E0C0B3] pt-6">
+          <label for="comments" class="mb-2 block text-sm leading-5 font-semibold">Comentarios o necesidades específicas <span class="font-normal text-[#594238]">(opcional)</span></label>
+          <textarea id="comments" name="comments" rows="5" maxlength="500" aria-describedby="comments-count comments-error" data-invalid="false" class="w-full resize-y rounded-md border border-[#8D7166] bg-white px-3 py-3 text-sm leading-[21px] text-[#151D20] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969] data-[invalid=true]:border-[#BA1A1A] data-[invalid=true]:bg-[#FFDAD6]"></textarea>
+          <div class="mt-1 flex flex-wrap justify-between gap-2 text-xs text-[#594238]"><p id="comments-error" class="min-h-5 text-sm text-[#93000A]" aria-live="polite"></p><p id="comments-count" aria-live="polite"><span id="comments-remaining">500</span> caracteres restantes</p></div>
+        </div>
+
+        <div class="mt-6 border-t border-[#E0C0B3] pt-6">
+          <label for="privacy" class="flex cursor-pointer items-start gap-3 rounded-sm text-sm leading-5 focus-within:outline-2 focus-within:outline-offset-4 focus-within:outline-[#076969]">
+            <input id="privacy" name="privacy" type="checkbox" required aria-describedby="privacy-error" data-invalid="false" class="mt-1 size-4 shrink-0 accent-[#9F3C00] data-[invalid=true]:outline-2 data-[invalid=true]:outline-offset-2 data-[invalid=true]:outline-[#BA1A1A]">
+            <span>Acepto política de privacidad <span aria-hidden="true" class="text-[#9F3C00]">*</span></span>
+          </label>
+          <p id="privacy-error" class="mt-1 min-h-5 text-sm text-[#93000A]" aria-live="polite"></p>
+        </div>
+
+        <div class="mt-7 flex flex-col gap-3 border-t border-[#E0C0B3] pt-6 sm:flex-row sm:items-center">
+          <button type="submit" class="inline-flex min-h-12 items-center justify-center rounded-md bg-[#9F3C00] px-6 py-3 text-sm font-semibold text-white transition-all duration-150 ease-out hover:bg-[#7D3000] hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#076969] active:translate-y-px motion-reduce:transition-none motion-reduce:transform-none">Enviar solicitud</button>
+          <button type="reset" class="inline-flex min-h-12 items-center justify-center rounded-md border border-[#076969] bg-white px-6 py-3 text-sm font-semibold text-[#076969] transition-all duration-150 ease-out hover:bg-[#EDF5F9] hover:shadow-sm focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#076969] active:translate-y-px motion-reduce:transition-none motion-reduce:transform-none">Limpiar formulario</button>
+        </div>
+      </form>
+
+      <section id="success-message" class="mt-6 rounded-lg border border-[#076969]/30 bg-[#9FEDEC]/40 p-5 text-[#151D20] sm:p-7" aria-labelledby="success-title" aria-live="polite" hidden>
+        <h2 id="success-title" class="font-display text-2xl font-semibold tracking-normal text-[#116E6E]">¡Gracias por tu interés en TrackFlow!</h2>
+        <p class="mt-1 text-sm font-semibold text-[#116E6E]">formulario enviado</p>
+        <p class="mt-3 leading-7">Hemos recibido tu solicitud. Nuestro equipo comercial revisará tu información y te contactará en las próximas 24-48 horas para agendar una llamada y conocer tus necesidades logísticas en detalle.</p>
+        <p class="mt-3 leading-7">Si tienes alguna consulta urgente, escríbenos directamente a <a class="font-semibold text-[#076969] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#076969]" href="mailto:comercial@trackflow.com">comercial@trackflow.com</a></p>
+      </section>
+    </main>
+
+    <footer class="bg-[#151D20] text-white">
+      <div class="mx-auto flex max-w-[1200px] flex-col gap-4 px-4 py-7 text-sm sm:px-6 md:flex-row md:items-center md:justify-between">
+        <p>© 2025 TrackFlow. Todos los derechos reservados.</p>
+        <a class="w-fit rounded-sm text-white underline decoration-white/50 underline-offset-4 hover:decoration-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white" href="https://linkedin.com/company/trackflow" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </footer>
+  </body>
+</html>
